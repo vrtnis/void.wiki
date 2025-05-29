@@ -1,5 +1,5 @@
 
-## 🧠 LLM Integration & Provider Support
+## 🤖 LLM Integration & Provider Support
 - [#679](https://github.com/voideditor/void/issues/679) – error while llm generates code
 - [#677](https://github.com/voideditor/void/issues/677) – [Feature] use LLMs for Code Localization
 - [#673](https://github.com/voideditor/void/issues/673) – [App]Can you add support for VScode LM API? That is, support for github copilot, refer to cline and roo cline
@@ -64,7 +64,7 @@
 - [#276](https://github.com/voideditor/void/issues/276) – Web Version
 - [#226](https://github.com/voideditor/void/issues/226) – Build AppImage for Linux
 
-## 🎯 Prompt, Token, and Cost Management
+## 💵 Prompt, Token, and Cost Management
 - [#646](https://github.com/voideditor/void/issues/646) – [Feature] Add rate limit slider
 - [#610](https://github.com/voideditor/void/issues/610) – [Feature]: add counters for tokens send/recived/total/grand total
 - [#485](https://github.com/voideditor/void/issues/485) – Cost tracking
