@@ -1,5 +1,5 @@
 
-## 🤖 LLM Integration & Provider Support
+## 🔗 LLM Integration & Provider Support
 - [#679](https://github.com/voideditor/void/issues/679) – error while llm generates code
 - [#677](https://github.com/voideditor/void/issues/677) – [Feature] use LLMs for Code Localization
 - [#673](https://github.com/voideditor/void/issues/673) – [App]Can you add support for VScode LM API? That is, support for github copilot, refer to cline and roo cline
