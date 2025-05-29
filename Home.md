@@ -1,4 +1,4 @@
-# 🧠 Thematic Roadmap for Void (Open Issues)
+# 🛣️ Thematic Roadmap for Void (Open Issues)
 
 This page groups key open issues by functional themes to help guide discussion, contribution, and prioritization.
 
