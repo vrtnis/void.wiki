@@ -8,15 +8,15 @@ This page groups key open issues by functional themes to help guide discussion, 
 
 > Issues related to model backends, OpenAI compatibility, vLLM, Claude, Gemini, etc.
 
-- [#672 – Azure OpenAI-compatible endpoint support](https://github.com/voideditor/void/issues/672)
-- [#596 – Vertex AI with Claude fails](https://github.com/voideditor/void/issues/596)
-- [#522 – GitHub Copilot as provider](https://github.com/voideditor/void/issues/522)
-- [#547 – API key config for local provider](https://github.com/voideditor/void/issues/547)
-- [#480 – API Keys for LiteLLM](https://github.com/voideditor/void/issues/480)
-- [#612 – Local vLLM provider selection](https://github.com/voideditor/void/issues/612)
-- [#509 – Think tokens on vLLM – DeepSeek](https://github.com/voideditor/void/issues/509)
-- [#508 – AWS Bedrock Support](https://github.com/voideditor/void/issues/508)
-- [#332 – OpenAI-Compatible API for Completion](https://github.com/voideditor/void/issues/332)
+- [#672](https://github.com/voideditor/void/issues/672) – Azure OpenAI-compatible endpoint support
+- [#596](https://github.com/voideditor/void/issues/596) – Vertex AI with Claude fails
+- [#522](https://github.com/voideditor/void/issues/522) – GitHub Copilot as provider
+- [#547](https://github.com/voideditor/void/issues/547) – API key config for local provider
+- [#480](https://github.com/voideditor/void/issues/480) – API Keys for LiteLLM
+- [#612](https://github.com/voideditor/void/issues/612) – Local vLLM provider selection
+- [#509](https://github.com/voideditor/void/issues/509) – Think tokens on vLLM – DeepSeek
+- [#508](https://github.com/voideditor/void/issues/508) – AWS Bedrock Support
+- [#332](https://github.com/voideditor/void/issues/332) – OpenAI-Compatible API for Completion
 
 ---
 
@@ -24,12 +24,12 @@ This page groups key open issues by functional themes to help guide discussion, 
 
 > App-breaking behavior, unexpected errors, startup freezes.
 
-- [#676 – 405 method not allowed](https://github.com/voideditor/void/issues/676)
-- [#625 – Freezes with light themes](https://github.com/voideditor/void/issues/625)
-- [#594 – Opens up with blank screen](https://github.com/voideditor/void/issues/594)
-- [#448 – White screen on project open](https://github.com/voideditor/void/issues/448)
-- [#566 – Blank interface on open](https://github.com/voideditor/void/issues/566)
-- [#418 – Freezes on startup](https://github.com/voideditor/void/issues/418)
+- [#676](https://github.com/voideditor/void/issues/676) – 405 method not allowed
+- [#625](https://github.com/voideditor/void/issues/625) – Freezes with light themes
+- [#594](https://github.com/voideditor/void/issues/594) – Opens up with blank screen
+- [#448](https://github.com/voideditor/void/issues/448) – White screen on project open
+- [#566](https://github.com/voideditor/void/issues/566) – Blank interface on open
+- [#418](https://github.com/voideditor/void/issues/418) – Freezes on startup
 
 ---
 
@@ -37,12 +37,12 @@ This page groups key open issues by functional themes to help guide discussion, 
 
 > Linux, Mac M4, WSL, Electron, AppImage issues.
 
-- [#675 – Installer damaged on Mac M4](https://github.com/voideditor/void/issues/675)
-- [#660 – Bump Electron version](https://github.com/voideditor/void/issues/660)
-- [#496 – Linux: AppImage fails](https://github.com/voideditor/void/issues/496)
-- [#411 – WSL terminal issues](https://github.com/voideditor/void/issues/411)
-- [#543 – WSL unsupported outside VS Code](https://github.com/voideditor/void/issues/543)
-- [#546 – Dev Containers extension only in VS Code](https://github.com/voideditor/void/issues/546)
+- [#675](https://github.com/voideditor/void/issues/675) – Installer damaged on Mac M4
+- [#660](https://github.com/voideditor/void/issues/660) – Bump Electron version
+- [#496](https://github.com/voideditor/void/issues/496) – Linux: AppImage fails
+- [#411](https://github.com/voideditor/void/issues/411) – WSL terminal issues
+- [#543](https://github.com/voideditor/void/issues/543) – WSL unsupported outside VS Code
+- [#546](https://github.com/voideditor/void/issues/546) – Dev Containers extension only in VS Code
 
 ---
 
@@ -50,10 +50,10 @@ This page groups key open issues by functional themes to help guide discussion, 
 
 > Prompt engineering, caching, tracking token usage.
 
-- [#405 – Prompt caching](https://github.com/voideditor/void/issues/405)
-- [#485 – Cost tracking](https://github.com/voideditor/void/issues/485)
-- [#610 – Token send/receive counters](https://github.com/voideditor/void/issues/610)
-- [#646 – Add rate limit slider](https://github.com/voideditor/void/issues/646)
+- [#405](https://github.com/voideditor/void/issues/405) – Prompt caching
+- [#485](https://github.com/voideditor/void/issues/485) – Cost tracking
+- [#610](https://github.com/voideditor/void/issues/610) – Token send/receive counters
+- [#646](https://github.com/voideditor/void/issues/646) – Add rate limit slider
 
 ---
 
@@ -61,12 +61,12 @@ This page groups key open issues by functional themes to help guide discussion, 
 
 > UI layout, chat mode, context injection, user flow features.
 
-- [#609 – Opened files as chat context](https://github.com/voideditor/void/issues/609)
-- [#600 – Dock AI Chat Panel](https://github.com/voideditor/void/issues/600)
-- [#473 – Import VSCode settings](https://github.com/voideditor/void/issues/473)
-- [#483 – Show diffs cleanly](https://github.com/voideditor/void/issues/483)
-- [#479 – Drag and drop from Explorer to Chat](https://github.com/voideditor/void/issues/479)
-- [#598 – Polling frequency config knob](https://github.com/voideditor/void/issues/598)
+- [#609](https://github.com/voideditor/void/issues/609) – Opened files as chat context
+- [#600](https://github.com/voideditor/void/issues/600) – Dock AI Chat Panel
+- [#473](https://github.com/voideditor/void/issues/473) – Import VSCode settings
+- [#483](https://github.com/voideditor/void/issues/483) – Show diffs cleanly
+- [#479](https://github.com/voideditor/void/issues/479) – Drag and drop from Explorer to Chat
+- [#598](https://github.com/voideditor/void/issues/598) – Polling frequency config knob
 
 ---
 
@@ -74,19 +74,15 @@ This page groups key open issues by functional themes to help guide discussion, 
 
 > Agent failures, enhancements, AI rules, branching.
 
-- [#611 – Agent fails to edit files](https://github.com/voideditor/void/issues/611)
-- [#649 – Agent devstral issues](https://github.com/voideditor/void/issues/649)
-- [#643 – Directory-based AI rules](https://github.com/voideditor/void/issues/643)
-- [#488 – Agent branching](https://github.com/voideditor/void/issues/488)
-- [#333 – Agent context](https://github.com/voideditor/void/issues/333)
+- [#611](https://github.com/voideditor/void/issues/611) – Agent fails to edit files
+- [#649](https://github.com/voideditor/void/issues/649) – Agent devstral issues
+- [#643](https://github.com/voideditor/void/issues/643) – Directory-based AI rules
+- [#488](https://github.com/voideditor/void/issues/488) – Agent branching
+- [#333](https://github.com/voideditor/void/issues/333) – Agent context
 
 ---
 
 ## 📌 Contributing
 
 To contribute, comment on a linked issue or tag yourself.  
-You can also check the main backlog of all issues here:  
-👉 [All Issues](https://github.com/voideditor/void/issues)
-
-For roadmap planning or focus discussions, join the weekly team call.
-
+View all issues here: [All Issues](https://github.com/voideditor/void/issues)
